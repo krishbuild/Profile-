@@ -1,18 +1,14 @@
 # Hi, I'm Krishna           
- exploring the intersection of 
-Mathematics × AI × Business × Deep Technology. 
-Currently:-    
-Learning AI & Machine Learning 
-Building mathematical foundations 
-Exploring deep-tech 
-Turning what I learn into projects 
+Exploring AI, technology, science and business.
+Learning, researching and building practical ideas along the way.
 ## Current Focus 
-AI 
+CS/AI 
 Mathematics 
 Software Engineering 
 Deep Technology 
 ## 🌐 Connect
 X: https://x.com/KrishBuildX 
+Linkdien : www.linkedin.com/in/krishbuild
 Email :- krishnasinghbiz@gmial.com
 
 
